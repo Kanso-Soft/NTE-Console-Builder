@@ -1,10 +1,10 @@
 # NTE Console Builder
 
-Draw the cells you can use and enter the modules you have. NTE Console Builder searches for valid placements, then lets you filter the results and see the exact module count in each layout. Copy the layout you want as a PNG for reference while placing modules in the game.
+NTE Console Builder works out which Neverness to Everness modules fit the console you have unlocked. Draw the usable cells, enter how many copies of each shape you own and exclude pieces you want to keep free. The solver searches placements on that exact board and reports when it hits the configured result limit or times out.
+
+The gallery lets you compare layouts side by side, then open one at full size to see exactly which modules it needs. Save the board and inventory as a preset for later. When you settle on a layout, copy its board as a PNG and use the image as a placement reference in the game.
 
 ![NTE Console Builder Solution Inspector showing a 5×4 board filled by seven modules](docs/screenshots/overview.png)
-
-*English v0.1.2 frontend preview with a sample layout.*
 
 ## Install on Windows
 
