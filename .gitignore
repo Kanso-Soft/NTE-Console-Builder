@@ -1,0 +1,10 @@
+/target
+node_modules/
+dist/
+.idea/
+*.zip
+graphify-out/
+
+
+# Shared bundle junction
+bundle/

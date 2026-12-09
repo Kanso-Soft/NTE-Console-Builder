@@ -1,0 +1,611 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root,
+  [data-theme="cyber-slate"] {
+    color-scheme: dark;
+    --canvas-bg: #090d16;
+    --header-bg: rgba(16, 20, 31, 0.92);
+    --surface-base: #0f1524;
+    --surface-card: #141b2d;
+    --surface-elevated: #1a2238;
+    --surface-input: #0a0e19;
+    --surface-hover: rgba(255, 255, 255, 0.05);
+    --border-subtle: rgba(148, 163, 184, 0.12);
+    --border-hover: rgba(148, 163, 184, 0.22);
+    --border-accent: rgba(56, 189, 248, 0.45);
+    --accent-cyan: #38bdf8;
+    --accent-blue: #6366f1;
+    --accent-indigo: #818cf8;
+    --accent-teal: #10b981;
+    --accent-amber: #f59e0b;
+    --accent-rose: #f43f5e;
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+  }
+
+  [data-theme="tokyo-night"] {
+    color-scheme: dark;
+    --canvas-bg: #16161e;
+    --header-bg: rgba(26, 27, 38, 0.92);
+    --surface-base: #1f2335;
+    --surface-card: #24283b;
+    --surface-elevated: #292e42;
+    --surface-input: #13141c;
+    --surface-hover: rgba(122, 162, 247, 0.1);
+    --border-subtle: rgba(122, 134, 182, 0.14);
+    --border-hover: rgba(122, 162, 247, 0.3);
+    --border-accent: rgba(122, 162, 247, 0.5);
+    --accent-cyan: #7dcfff;
+    --accent-blue: #7aa2f7;
+    --accent-indigo: #bb9af7;
+    --accent-teal: #73daca;
+    --accent-amber: #e0af68;
+    --accent-rose: #f7768e;
+    --text-primary: #c0caf5;
+    --text-secondary: #9aa5ce;
+    --text-muted: #565f89;
+  }
+
+  [data-theme="obsidian-studio"] {
+    color-scheme: dark;
+    --canvas-bg: #0c0e12;
+    --header-bg: rgba(18, 21, 27, 0.92);
+    --surface-base: #161922;
+    --surface-card: #1a1e27;
+    --surface-elevated: #222733;
+    --surface-input: #0e1015;
+    --surface-hover: rgba(16, 185, 129, 0.08);
+    --border-subtle: rgba(148, 163, 184, 0.12);
+    --border-hover: rgba(16, 185, 129, 0.3);
+    --border-accent: rgba(16, 185, 129, 0.5);
+    --accent-cyan: #10b981;
+    --accent-blue: #06b6d4;
+    --accent-indigo: #3b82f6;
+    --accent-teal: #10b981;
+    --accent-amber: #f59e0b;
+    --accent-rose: #ef4444;
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+  }
+
+  [data-theme="nordic-frost"] {
+    color-scheme: dark;
+    --canvas-bg: #1e222a;
+    --header-bg: rgba(36, 41, 51, 0.92);
+    --surface-base: #292e3a;
+    --surface-card: #2e3440;
+    --surface-elevated: #3b4252;
+    --surface-input: #1a1d24;
+    --surface-hover: rgba(136, 192, 208, 0.1);
+    --border-subtle: rgba(216, 222, 233, 0.14);
+    --border-hover: rgba(136, 192, 208, 0.3);
+    --border-accent: rgba(136, 192, 208, 0.5);
+    --accent-cyan: #88c0d0;
+    --accent-blue: #81a1c1;
+    --accent-indigo: #b48ead;
+    --accent-teal: #a3be8c;
+    --accent-amber: #ebcb8b;
+    --accent-rose: #bf616a;
+    --text-primary: #eceff4;
+    --text-secondary: #d8dee9;
+    --text-muted: #8892b0;
+  }
+
+  [data-theme="rose-pine"] {
+    color-scheme: dark;
+    --canvas-bg: #14121e;
+    --header-bg: rgba(25, 23, 36, 0.92);
+    --surface-base: #1f1d2e;
+    --surface-card: #26233a;
+    --surface-elevated: #312f44;
+    --surface-input: #161420;
+    --surface-hover: rgba(235, 111, 146, 0.1);
+    --border-subtle: rgba(224, 222, 244, 0.14);
+    --border-hover: rgba(235, 111, 146, 0.3);
+    --border-accent: rgba(235, 111, 146, 0.5);
+    --accent-cyan: #eb6f92;
+    --accent-blue: #31748f;
+    --accent-indigo: #c4a7e7;
+    --accent-teal: #9ccfd8;
+    --accent-amber: #f6c177;
+    --accent-rose: #eb6f92;
+    --text-primary: #e0def4;
+    --text-secondary: #b0abcb;
+    --text-muted: #797593;
+  }
+
+  [data-theme="fluent-dark"] {
+    color-scheme: dark;
+    --canvas-bg: #141416;
+    --header-bg: rgba(27, 27, 30, 0.92);
+    --surface-base: #202024;
+    --surface-card: #28282d;
+    --surface-elevated: #323238;
+    --surface-input: #18181a;
+    --surface-hover: rgba(96, 205, 255, 0.08);
+    --border-subtle: rgba(255, 255, 255, 0.08);
+    --border-hover: rgba(96, 205, 255, 0.25);
+    --border-accent: rgba(96, 205, 255, 0.5);
+    --accent-cyan: #60cdff;
+    --accent-blue: #0078d4;
+    --accent-indigo: #8764b8;
+    --accent-teal: #107c41;
+    --accent-amber: #ffb900;
+    --accent-rose: #d13438;
+    --text-primary: #ffffff;
+    --text-secondary: #d4d4d8;
+    --text-muted: #a1a1aa;
+  }
+
+  [data-theme="night-owl"] {
+    color-scheme: dark;
+    --canvas-bg: #010f1c;
+    --header-bg: rgba(1, 22, 39, 0.92);
+    --surface-base: #061e32;
+    --surface-card: #0b253a;
+    --surface-elevated: #10334f;
+    --surface-input: #01111e;
+    --surface-hover: rgba(130, 170, 255, 0.1);
+    --border-subtle: rgba(130, 170, 255, 0.14);
+    --border-hover: rgba(130, 170, 255, 0.3);
+    --border-accent: rgba(127, 219, 202, 0.5);
+    --accent-cyan: #7fdbca;
+    --accent-blue: #82aaff;
+    --accent-indigo: #c792ea;
+    --accent-teal: #22da6e;
+    --accent-amber: #ecc48d;
+    --accent-rose: #ef5350;
+    --text-primary: #d6deeb;
+    --text-secondary: #9caec4;
+    --text-muted: #6e88a0;
+  }
+
+  [data-theme="ayu-mirage"] {
+    color-scheme: dark;
+    --canvas-bg: #171b24;
+    --header-bg: rgba(31, 36, 48, 0.92);
+    --surface-base: #232835;
+    --surface-card: #262c3a;
+    --surface-elevated: #2e3547;
+    --surface-input: #191e2a;
+    --surface-hover: rgba(255, 204, 102, 0.1);
+    --border-subtle: rgba(255, 204, 102, 0.12);
+    --border-hover: rgba(255, 204, 102, 0.28);
+    --border-accent: rgba(255, 204, 102, 0.5);
+    --accent-cyan: #ffcc66;
+    --accent-blue: #73d0ff;
+    --accent-indigo: #d4bfff;
+    --accent-teal: #bae67e;
+    --accent-amber: #ffcc66;
+    --accent-rose: #f28779;
+    --text-primary: #cbccc6;
+    --text-secondary: #9da5b4;
+    --text-muted: #707a8c;
+  }
+
+  [data-theme="gruvbox-dark"] {
+    color-scheme: dark;
+    --canvas-bg: #1d2021;
+    --header-bg: rgba(40, 40, 40, 0.92);
+    --surface-base: #2d2c2b;
+    --surface-card: #32302f;
+    --surface-elevated: #3c3836;
+    --surface-input: #202020;
+    --surface-hover: rgba(250, 189, 47, 0.1);
+    --border-subtle: rgba(235, 219, 178, 0.12);
+    --border-hover: rgba(250, 189, 47, 0.28);
+    --border-accent: rgba(250, 189, 47, 0.5);
+    --accent-cyan: #fabd2f;
+    --accent-blue: #83a598;
+    --accent-indigo: #d3869b;
+    --accent-teal: #8ec07c;
+    --accent-amber: #fe8019;
+    --accent-rose: #fb4934;
+    --text-primary: #ebdbb2;
+    --text-secondary: #d5c4a1;
+    --text-muted: #a89984;
+  }
+
+  [data-theme="catppuccin-mocha"] {
+    color-scheme: dark;
+    --canvas-bg: #11111b;
+    --header-bg: rgba(24, 24, 37, 0.92);
+    --surface-base: #1b1b2a;
+    --surface-card: #1e1e2e;
+    --surface-elevated: #252538;
+    --surface-input: #151521;
+    --surface-hover: rgba(203, 166, 247, 0.1);
+    --border-subtle: rgba(147, 153, 178, 0.14);
+    --border-hover: rgba(203, 166, 247, 0.3);
+    --border-accent: rgba(203, 166, 247, 0.5);
+    --accent-cyan: #cba6f7;
+    --accent-blue: #89b4fa;
+    --accent-indigo: #b4befe;
+    --accent-teal: #a6e3a1;
+    --accent-amber: #f9e2af;
+    --accent-rose: #f38ba8;
+    --text-primary: #cdd6f4;
+    --text-secondary: #bac2de;
+    --text-muted: #9399b2;
+  }
+
+  [data-theme="one-dark-pro"] {
+    color-scheme: dark;
+    --canvas-bg: #1e2227;
+    --header-bg: rgba(40, 44, 52, 0.92);
+    --surface-base: #252931;
+    --surface-card: #2c313a;
+    --surface-elevated: #333842;
+    --surface-input: #1c2025;
+    --surface-hover: rgba(97, 175, 239, 0.1);
+    --border-subtle: rgba(171, 178, 191, 0.14);
+    --border-hover: rgba(97, 175, 239, 0.3);
+    --border-accent: rgba(97, 175, 239, 0.5);
+    --accent-cyan: #61afef;
+    --accent-blue: #56b6c2;
+    --accent-indigo: #c678dd;
+    --accent-teal: #98c379;
+    --accent-amber: #e5c07b;
+    --accent-rose: #e06c75;
+    --text-primary: #e6edf3;
+    --text-secondary: #abb2bf;
+    --text-muted: #9aa2b1;
+  }
+
+  [data-theme="kanagawa"] {
+    color-scheme: dark;
+    --canvas-bg: #16161d;
+    --header-bg: rgba(31, 31, 40, 0.92);
+    --surface-base: #252530;
+    --surface-card: #2a2a37;
+    --surface-elevated: #323238;
+    --surface-input: #181820;
+    --surface-hover: rgba(126, 156, 216, 0.1);
+    --border-subtle: rgba(140, 148, 148, 0.14);
+    --border-hover: rgba(126, 156, 216, 0.3);
+    --border-accent: rgba(126, 156, 216, 0.5);
+    --accent-cyan: #7e9cd8;
+    --accent-blue: #7aa89f;
+    --accent-indigo: #957fb8;
+    --accent-teal: #98bb6c;
+    --accent-amber: #e6c384;
+    --accent-rose: #c34043;
+    --text-primary: #dcd7ba;
+    --text-secondary: #c8c093;
+    --text-muted: #8c9494;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: transparent;
+  }
+
+  body {
+    @apply m-0 font-sans antialiased selection:bg-accentCyan/30 selection:text-white;
+    color: var(--text-primary);
+    background-color: transparent;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+
+  button:focus:not(:focus-visible),
+  input:focus:not(:focus-visible),
+  select:focus:not(:focus-visible),
+  summary:focus:not(:focus-visible) {
+    outline: none;
+    box-shadow: none;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  summary:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--accent-cyan);
+  }
+}
+
+@layer components {
+  /* Ultra-thin sleek dark scrollbar */
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 9999px;
+    transition: background 0.15s ease;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.25);
+  }
+
+  .custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.14) transparent;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  /* Blueprint Grid Pattern for Canvas Viewport (clean matte surface + subtle blueprint lines, zero radial glare) */
+  .blueprint-canvas-bg {
+    background-color: var(--canvas-bg);
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.024) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.024) 1px, transparent 1px);
+    background-size: 32px 32px;
+    transition: background-color 0.2s ease;
+  }
+
+  /* Dynamic Mica / Acrylic window translucency permeation */
+  html[data-vibrancy="mica"] .blueprint-canvas-bg,
+  html[data-vibrancy="acrylic"] .blueprint-canvas-bg {
+    background-color: rgba(0, 0, 0, 0.22);
+  }
+
+  html[data-vibrancy="none"] .blueprint-canvas-bg {
+    background-color: var(--canvas-bg);
+  }
+
+  /* Application Frame: Header & Footer with Matte Luma Separation */
+  .app-header {
+    background-color: var(--header-bg);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    color: var(--text-primary);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    -webkit-app-region: drag;
+    user-select: none;
+    transition: background-color 0.2s ease;
+  }
+
+  .app-header button,
+  .app-header input,
+  .app-header select,
+  .app-header [role="button"],
+  .app-header .segmented-container,
+  .app-header .no-drag {
+    -webkit-app-region: no-drag !important;
+  }
+
+  /* Native Windows 11 Window Controls */
+  .window-controls {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    margin-left: 4px;
+    padding-left: 6px;
+    -webkit-app-region: no-drag;
+  }
+
+  .win-btn {
+    width: 36px;
+    height: 28px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    color: var(--text-secondary);
+    cursor: pointer;
+    border-radius: 6px;
+    padding: 0;
+    margin: 0;
+    flex-shrink: 0;
+    -webkit-app-region: no-drag;
+    transition: background 0.12s ease, color 0.12s ease, transform 0.1s ease;
+  }
+
+  .win-btn:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--text-primary);
+  }
+
+  .win-btn:active {
+    background: rgba(255, 255, 255, 0.14);
+    transform: scale(0.96);
+  }
+
+  .win-btn.close:hover {
+    background-color: #e81123 !important;
+    color: #ffffff !important;
+  }
+
+  .win-btn.close:active {
+    background-color: #bf0f1d !important;
+    color: #ffffff !important;
+  }
+
+  .app-footer {
+    background-color: var(--header-bg);
+    color: var(--text-secondary);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    transition: background-color 0.2s ease;
+  }
+
+  /* Bento Panels & Card Containers: Matte Luma Elevation, Borderless Silence */
+  .panel-shell {
+    background-color: var(--surface-base);
+    box-shadow: 0 8px 28px -4px rgba(0, 0, 0, 0.35);
+    @apply flex flex-col rounded-2xl border-0 backdrop-blur-xl;
+  }
+
+  .bento-card {
+    background-color: var(--surface-card);
+    box-shadow: 0 2px 10px -2px rgba(0, 0, 0, 0.22);
+    @apply rounded-xl border-0 p-3.5 transition-colors duration-150;
+  }
+
+  .section-heading {
+    @apply mb-3 flex items-center justify-between;
+  }
+
+  .section-title {
+    color: var(--text-primary);
+    @apply flex items-center gap-2 text-xs font-bold uppercase tracking-wider;
+  }
+
+  .section-subtitle {
+    color: var(--text-muted);
+    @apply text-xs font-normal;
+  }
+
+  /* Form Inputs & Controls (outlined boundaries preserved for editable controls) */
+  .control-input {
+    background-color: var(--surface-input);
+    border-color: var(--border-subtle);
+    color: var(--text-primary);
+    @apply h-9 rounded-xl border px-3 text-xs outline-none transition-colors placeholder:text-slate-500;
+  }
+
+  .control-input:hover {
+    border-color: var(--border-hover);
+  }
+
+  .control-input:focus {
+    border-color: var(--accent-cyan);
+    box-shadow: 0 0 0 1px var(--accent-cyan);
+  }
+
+  /* ModernUI Filled Tonal Buttons (borderless tonal containers) */
+  .icon-button {
+    background-color: var(--surface-card);
+    color: var(--text-secondary);
+    @apply inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border-0 transition-all duration-150 active:scale-95 disabled:pointer-events-none disabled:opacity-35 cursor-pointer;
+  }
+
+  .icon-button:hover {
+    background-color: var(--surface-elevated);
+    color: var(--text-primary);
+  }
+
+  .icon-button.accent {
+    color: var(--accent-cyan);
+    background-color: color-mix(in srgb, var(--accent-cyan) 16%, transparent);
+  }
+
+  .icon-button.accent:hover {
+    background-color: color-mix(in srgb, var(--accent-cyan) 24%, transparent);
+  }
+
+  .icon-button.danger,
+  .subtle-button.danger {
+    background-color: rgba(244, 63, 94, 0.12);
+    @apply text-rose-300 hover:bg-rose-500/20 hover:text-rose-200 active:scale-95;
+  }
+
+  .subtle-button {
+    background-color: var(--surface-elevated);
+    color: var(--text-primary);
+    @apply inline-flex h-9 items-center gap-1.5 rounded-xl border-0 px-3.5 text-xs font-semibold transition-all duration-150 active:scale-95 disabled:pointer-events-none disabled:opacity-35 cursor-pointer select-none;
+  }
+
+  .subtle-button:hover {
+    background-color: color-mix(in srgb, var(--surface-elevated) 82%, white 18%);
+    color: var(--text-primary);
+  }
+
+  .primary-button {
+    background-color: var(--accent-cyan);
+    color: #0b0f17;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+    @apply relative inline-flex h-11 items-center justify-center gap-2 overflow-hidden rounded-xl border-0 px-5 text-sm font-bold tracking-wide transition-all duration-150 hover:brightness-110 active:scale-[0.98] disabled:pointer-events-none disabled:opacity-40 cursor-pointer select-none;
+  }
+
+  /* Segmented Mode Switcher: Monolithic Recessed Well + Filled Tonal Active Pill */
+  .segmented-container {
+    background-color: var(--surface-input);
+    @apply flex items-center gap-1 rounded-xl border-0 p-1;
+  }
+
+  .segmented-tab {
+    color: var(--text-secondary);
+    @apply inline-flex h-[34px] sm:h-[36px] items-center gap-1.5 sm:gap-2 rounded-lg border-0 px-2.5 sm:px-3.5 text-xs sm:text-sm font-semibold transition-all duration-150 hover:text-[var(--text-primary)] hover:bg-[var(--surface-hover)] active:scale-95 disabled:pointer-events-none disabled:opacity-35 cursor-pointer select-none;
+  }
+
+  .segmented-tab-active {
+    background-color: color-mix(in srgb, var(--accent-cyan) 16%, var(--surface-card));
+    color: var(--accent-cyan);
+    font-weight: 700;
+  }
+
+  /* Module Accordion Details: Borderless Tonal Surface */
+  .module-group {
+    background-color: var(--surface-card);
+    box-shadow: 0 2px 8px -2px rgba(0, 0, 0, 0.2);
+    @apply rounded-xl border-0 transition-colors;
+  }
+
+  .module-group summary {
+    color: var(--text-primary);
+    @apply flex cursor-pointer list-none items-center justify-between px-3.5 py-2.5 text-xs font-semibold select-none hover:bg-white/[0.03] transition-colors;
+  }
+
+  .module-group summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .module-group-chevron {
+    color: var(--text-muted);
+    @apply text-xs transition-transform duration-200;
+  }
+
+  .module-group[open] .module-group-chevron {
+    transform: rotate(180deg);
+  }
+
+  /* Gallery Card: Borderless Matte Tile with Tonal Hover */
+  .gallery-card {
+    background-color: var(--surface-card);
+    color: var(--text-primary);
+    box-shadow: 0 2px 10px -2px rgba(0, 0, 0, 0.22);
+    @apply flex flex-col items-center justify-center gap-2 rounded-xl border-0 p-3 text-xs font-medium transition-colors duration-150 cursor-pointer;
+    content-visibility: auto;
+  }
+
+  .gallery-card:hover {
+    background-color: var(--surface-elevated);
+  }
+}
