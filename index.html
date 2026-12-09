@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cyber-slate">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/app-icon.svg" />
+    <title>NTE Console Builder</title>
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('nteconsole.theme') || 'cyber-slate';
+          document.documentElement.setAttribute('data-theme', saved);
+          var savedLang = localStorage.getItem('nteconsole.language');
+          document.documentElement.lang = (savedLang === 'en' || savedLang === 'uk' || savedLang === 'ru') ? savedLang : 'en';
+        } catch (_) {}
+      })();
+    </script>
+  </head>
+  <body class="m-0 p-0 overflow-hidden select-none">
+    <div id="root" class="h-screen w-screen"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
